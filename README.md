@@ -14,17 +14,17 @@ you basically just use the slash commands below on a channel or dms (i think)
 ### commands
 there are currently 3 available commands
 
-/jnsb-ping
+/jnsb-ping - 🏓
 
-/jnsb-help
+/jnsb-help - shows all the commands available or something
 
-/jnsb-catfact
+/jnsb-catfact - get a cat fact via someones api
 
 2 of them disabled or/and unfinished
 
-/jnsb-tetr.profile
+/jnsb-tetr.profile - ch.tetr.io but for slack (basically tetr.io profile search) (btw i did not make (ch.)tetr.io just wanted to tell you that bc of branding lmao)
 
-/jnsb-caas
+/jnsb-caas - show a random cat image via someones api
 
 ## self hosting installation and setup or smth
 ### slack bot setup
@@ -73,3 +73,7 @@ after that run it with
 node index.js
 ```
 i think thats all
+
+## credits or something
+
+osk for creating tetr.io
